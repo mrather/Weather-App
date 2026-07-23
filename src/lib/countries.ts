@@ -1,0 +1,68 @@
+// Countries with reliable postal-code lookup support via the Zippopotam.us
+// geocoding API (http://www.zippopotam.us/). This is not every country in the
+// world — it's the set for which postcode -> lat/lon lookup actually works.
+export const SUPPORTED_COUNTRIES: { code: string; name: string }[] = [
+  { code: "US", name: "United States" },
+  { code: "CA", name: "Canada" },
+  { code: "GB", name: "United Kingdom" },
+  { code: "AU", name: "Australia" },
+  { code: "NZ", name: "New Zealand" },
+  { code: "DE", name: "Germany" },
+  { code: "FR", name: "France" },
+  { code: "ES", name: "Spain" },
+  { code: "IT", name: "Italy" },
+  { code: "NL", name: "Netherlands" },
+  { code: "BE", name: "Belgium" },
+  { code: "CH", name: "Switzerland" },
+  { code: "AT", name: "Austria" },
+  { code: "SE", name: "Sweden" },
+  { code: "NO", name: "Norway" },
+  { code: "DK", name: "Denmark" },
+  { code: "FI", name: "Finland" },
+  { code: "PL", name: "Poland" },
+  { code: "PT", name: "Portugal" },
+  { code: "IE", name: "Ireland" },
+  { code: "IS", name: "Iceland" },
+  { code: "CZ", name: "Czech Republic" },
+  { code: "SK", name: "Slovakia" },
+  { code: "SI", name: "Slovenia" },
+  { code: "HU", name: "Hungary" },
+  { code: "LU", name: "Luxembourg" },
+  { code: "LI", name: "Liechtenstein" },
+  { code: "MC", name: "Monaco" },
+  { code: "MT", name: "Malta" },
+  { code: "AD", name: "Andorra" },
+  { code: "SM", name: "San Marino" },
+  { code: "VA", name: "Vatican City" },
+  { code: "BG", name: "Bulgaria" },
+  { code: "LT", name: "Lithuania" },
+  { code: "LV", name: "Latvia" },
+  { code: "MD", name: "Moldova" },
+  { code: "MK", name: "North Macedonia" },
+  { code: "RU", name: "Russia" },
+  { code: "TR", name: "Turkey" },
+  { code: "JP", name: "Japan" },
+  { code: "IN", name: "India" },
+  { code: "MY", name: "Malaysia" },
+  { code: "PH", name: "Philippines" },
+  { code: "TH", name: "Thailand" },
+  { code: "LK", name: "Sri Lanka" },
+  { code: "PK", name: "Pakistan" },
+  { code: "BD", name: "Bangladesh" },
+  { code: "BR", name: "Brazil" },
+  { code: "MX", name: "Mexico" },
+  { code: "AR", name: "Argentina" },
+  { code: "CO", name: "Colombia" },
+  { code: "GT", name: "Guatemala" },
+  { code: "DO", name: "Dominican Republic" },
+  { code: "ZA", name: "South Africa" },
+  { code: "NA", name: "Namibia" },
+  { code: "DZ", name: "Algeria" },
+];
+
+export function countryNameFor(code: string): string {
+  return (
+    SUPPORTED_COUNTRIES.find((c) => c.code === code.toUpperCase())?.name ??
+    code.toUpperCase()
+  );
+}

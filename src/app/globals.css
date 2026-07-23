@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f8fb;
+  --background-elevated: #ffffff;
+  --foreground: #0f172a;
+  --foreground-muted: #57647a;
+  --border: #e2e8f0;
+  --accent: #2f6fed;
+  --accent-soft: #eaf1ff;
+  --warm: #f5a623;
+  --warm-soft: #fef3e0;
+  --cool: #38bdf8;
+  --success: #22b573;
+  --danger: #e5484d;
+  --radius: 18px;
+}
+
+.dark {
+  --background: #0b1120;
+  --background-elevated: #121b2e;
+  --foreground: #e8edf7;
+  --foreground-muted: #93a1b8;
+  --border: #223046;
+  --accent: #5b8def;
+  --accent-soft: #182741;
+  --warm: #f6b93b;
+  --warm-soft: #24200f;
+  --cool: #38bdf8;
+  --success: #34d399;
+  --danger: #f87171;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-elevated: var(--background-elevated);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warm: var(--warm);
+  --color-warm-soft: var(--warm-soft);
+  --color-cool: var(--cool);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --font-display: var(--font-sora);
+  --font-body: var(--font-inter);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+.card {
+  background: var(--background-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 1.6s ease-in-out infinite;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.45s ease-out both;
+}
