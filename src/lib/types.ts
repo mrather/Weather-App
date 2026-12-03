@@ -33,7 +33,26 @@ export type WeatherResponse = {
   days: DailyWeather[];
 };
 
+export type WeatherAlert = {
+  event: string;
+  severity: string;
+  headline?: string;
+  expires?: string;
+  url?: string;
+};
+
+export type TrendRequestLocation = {
+  latitude: number;
+  longitude: number;
+  countryCode: string;
+};
+
 export type TrendResponse = {
   narrative: string;
-  degraded?: boolean; // true if returned without a real OpenAI call (no key configured)
+  degraded?: boolean; // true if returned without a real model call (no key configured, or fallback)
+  verified?: boolean; // true if every number in the narrative was checked against the data
+  skill?: string; // which skill produced the narrative
+  toolsUsed?: string[]; // tools the agent called (climate normals, alerts, knowledge search, ...)
+  alerts?: WeatherAlert[]; // active official alerts surfaced to the UI
+  model?: string; // model that wrote the final narrative
 };

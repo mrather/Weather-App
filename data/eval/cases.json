@@ -1,0 +1,59 @@
+[
+  {
+    "id": "warming-dry",
+    "skill": "trend",
+    "locationLabel": "Testville, IN",
+    "days": [
+      { "date": "2026-04-06", "label": "Mon", "tempHigh": 51, "tempLow": 34, "precipitationChance": 5, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-07", "label": "Tue", "tempHigh": 54, "tempLow": 36, "precipitationChance": 10, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-08", "label": "Wed", "tempHigh": 57, "tempLow": 39, "precipitationChance": 5, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-09", "label": "Thu", "tempHigh": 60, "tempLow": 42, "precipitationChance": 10, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-10", "label": "Fri", "tempHigh": 63, "tempLow": 44, "precipitationChance": 15, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-11", "label": "Sat", "tempHigh": 66, "tempLow": 47, "precipitationChance": 20, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-04-12", "label": "Sun", "tempHigh": 65, "tempLow": 49, "precipitationChance": 40, "precipitationAmount": null, "isForecast": true }
+    ],
+    "expect": { "mentionAny": ["warm", "climb", "rising", "up"], "avoid": ["cooling", "colder"] }
+  },
+  {
+    "id": "cold-front",
+    "skill": "trend",
+    "locationLabel": "Frontier, IL",
+    "days": [
+      { "date": "2026-10-19", "label": "Mon", "tempHigh": 72, "tempLow": 55, "precipitationChance": 10, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-10-20", "label": "Tue", "tempHigh": 74, "tempLow": 58, "precipitationChance": 20, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-10-21", "label": "Wed", "tempHigh": 71, "tempLow": 52, "precipitationChance": 70, "precipitationAmount": null, "isForecast": true, "summary": "Showers And Thunderstorms Likely" },
+      { "date": "2026-10-22", "label": "Thu", "tempHigh": 49, "tempLow": 35, "precipitationChance": 60, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-10-23", "label": "Fri", "tempHigh": 47, "tempLow": 30, "precipitationChance": 10, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-10-24", "label": "Sat", "tempHigh": 50, "tempLow": 33, "precipitationChance": 5, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-10-25", "label": "Sun", "tempHigh": 53, "tempLow": 36, "precipitationChance": 5, "precipitationAmount": null, "isForecast": true }
+    ],
+    "expect": { "mentionAny": ["drop", "front", "plunge", "cool", "colder", "chill"], "mentionAll": ["Thu"] }
+  },
+  {
+    "id": "quiet-steady",
+    "skill": "trend",
+    "locationLabel": "Calm Bay, GB",
+    "days": [
+      { "date": "2026-11-23", "label": "Mon", "tempHigh": 46, "tempLow": 38, "precipitationChance": null, "precipitationAmount": 0, "isForecast": false },
+      { "date": "2026-11-24", "label": "Tue", "tempHigh": 45, "tempLow": 37, "precipitationChance": null, "precipitationAmount": 0.02, "isForecast": false },
+      { "date": "2026-11-25", "label": "Today", "tempHigh": 46, "tempLow": 39, "precipitationChance": 15, "precipitationAmount": 0, "isForecast": true },
+      { "date": "2026-11-26", "label": "Thu", "tempHigh": 47, "tempLow": 38, "precipitationChance": 10, "precipitationAmount": 0, "isForecast": true },
+      { "date": "2026-11-27", "label": "Fri", "tempHigh": 45, "tempLow": 37, "precipitationChance": 20, "precipitationAmount": 0, "isForecast": true },
+      { "date": "2026-11-28", "label": "Sat", "tempHigh": 46, "tempLow": 38, "precipitationChance": 10, "precipitationAmount": 0, "isForecast": true }
+    ],
+    "expect": { "mentionAny": ["steady", "quiet", "flat", "consistent", "little change", "not much"] }
+  },
+  {
+    "id": "plan-run",
+    "skill": "plan",
+    "question": "Which day is best for a long run?",
+    "locationLabel": "Runner City, CO",
+    "days": [
+      { "date": "2026-05-04", "label": "Mon", "tempHigh": 62, "tempLow": 44, "precipitationChance": 60, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-05-05", "label": "Tue", "tempHigh": 58, "tempLow": 41, "precipitationChance": 10, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-05-06", "label": "Wed", "tempHigh": 66, "tempLow": 45, "precipitationChance": 30, "precipitationAmount": null, "isForecast": true },
+      { "date": "2026-05-07", "label": "Thu", "tempHigh": 81, "tempLow": 55, "precipitationChance": 20, "precipitationAmount": null, "isForecast": true }
+    ],
+    "expect": { "mentionAll": ["Tue"], "avoid": ["Monday is the best", "Mon is best"] }
+  }
+]

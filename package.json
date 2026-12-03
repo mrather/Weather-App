@@ -7,7 +7,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx --test src/lib/ai/ai.test.ts",
+    "typecheck": "tsc --noEmit",
+    "rag:build": "tsx scripts/rag/build-index.ts",
+    "ft:generate": "tsx scripts/finetune/generate.ts",
+    "ft:review": "tsx scripts/finetune/review.ts",
+    "ft:export": "tsx scripts/finetune/export-dataset.ts",
+    "eval": "tsx scripts/eval/run-evals.ts",
+    "prebuild": "tsx scripts/rag/build-index.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -26,6 +34,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "tailwindcss": "^4",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }
