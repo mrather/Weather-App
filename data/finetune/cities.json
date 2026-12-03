@@ -1,0 +1,22 @@
+[
+  { "label": "Washington, IN", "latitude": 38.6592, "longitude": -87.1728, "countryCode": "US" },
+  { "label": "Brooklyn, NY", "latitude": 40.6782, "longitude": -73.9442, "countryCode": "US" },
+  { "label": "Chicago, IL", "latitude": 41.8781, "longitude": -87.6298, "countryCode": "US" },
+  { "label": "Miami, FL", "latitude": 25.7617, "longitude": -80.1918, "countryCode": "US" },
+  { "label": "Denver, CO", "latitude": 39.7392, "longitude": -104.9903, "countryCode": "US" },
+  { "label": "Phoenix, AZ", "latitude": 33.4484, "longitude": -112.074, "countryCode": "US" },
+  { "label": "Seattle, WA", "latitude": 47.6062, "longitude": -122.3321, "countryCode": "US" },
+  { "label": "Minneapolis, MN", "latitude": 44.9778, "longitude": -93.265, "countryCode": "US" },
+  { "label": "New Orleans, LA", "latitude": 29.9511, "longitude": -90.0715, "countryCode": "US" },
+  { "label": "Anchorage, AK", "latitude": 61.2181, "longitude": -149.9003, "countryCode": "US" },
+  { "label": "London, GB", "latitude": 51.5072, "longitude": -0.1276, "countryCode": "GB" },
+  { "label": "Toronto, CA", "latitude": 43.6532, "longitude": -79.3832, "countryCode": "CA" },
+  { "label": "Berlin, DE", "latitude": 52.52, "longitude": 13.405, "countryCode": "DE" },
+  { "label": "Madrid, ES", "latitude": 40.4168, "longitude": -3.7038, "countryCode": "ES" },
+  { "label": "Tokyo, JP", "latitude": 35.6762, "longitude": 139.6503, "countryCode": "JP" },
+  { "label": "Sydney, AU", "latitude": -33.8688, "longitude": 151.2093, "countryCode": "AU" },
+  { "label": "Mexico City, MX", "latitude": 19.4326, "longitude": -99.1332, "countryCode": "MX" },
+  { "label": "Mumbai, IN", "latitude": 19.076, "longitude": 72.8777, "countryCode": "IN" },
+  { "label": "Reykjavik, IS", "latitude": 64.1466, "longitude": -21.9426, "countryCode": "IS" },
+  { "label": "Cape Town, ZA", "latitude": -33.9249, "longitude": 18.4241, "countryCode": "ZA" }
+]
